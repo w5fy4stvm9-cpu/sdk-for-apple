@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [appwrite](https://github.com/appwrite) project's [sdk-for-apple](https://github.com/appwrite/sdk-for-apple). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original BSD-3-Clause license is kept unchanged.
+
 # Appwrite Apple SDK
 
 ![Swift Package Manager](https://img.shields.io/badge/swift%20package%20manager-22.0.0-green.svg?style=flat-square)
